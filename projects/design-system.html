@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design System · Meri</title>
+  <meta name="description" content="Token architecture, foundations and 60 documented components for an enterprise product, ready to scale to a second one.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Meri · María Prieto-Puga García">
+  <meta property="og:title" content="Design System · Meri">
+  <meta property="og:description" content="Token architecture, foundations and 60 documented components for an enterprise product, ready to scale to a second one.">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:url" content="https://mariaprietopuga.com/projects/design-system.html">
+  <meta property="og:image" content="https://mariaprietopuga.com/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Meri logo">
+  <link rel="canonical" href="https://mariaprietopuga.com/projects/design-system.html">
+  <meta name="author" content="María Prieto-Puga García">
+  <meta name="theme-color" content="#5c19f4">
+  <link rel="icon" href="../assets/img/avatar.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/nunito-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header site-header--divider" id="top">
+    <a class="logo" href="../index.html" aria-label="Meri — home">
+      <img class="logo__default" src="../assets/img/logo.svg" alt="" width="142" height="103">
+      <img class="logo__hover" src="../assets/img/logo-hover.svg" alt="" width="142" height="103">
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a class="btn btn--tertiary btn--m" href="../projects.html" aria-current="page">Projects</a></li>
+        <li><a class="btn btn--tertiary btn--m" href="../about.html">About</a></li>
+        <li><a class="btn btn--tertiary btn--m" href="../contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <img class="case__hero" src="../assets/img/cases/design-system-hero.webp" alt="" width="1920" height="956">
+    <article class="container container--narrow case">
+      <header class="case__header">
+        <h1 class="case__title">Design System</h1>
+        <p class="case__category">Design Systems</p>
+      </header>
+      <div class="case__summary">
+        <div class="case__summary-text">
+          <p class="case__intro">A Design System built from the ground up for an enterprise product: token architecture, foundations, 60 documented components and the handoff process with development. Today one product uses it, and a second one will adopt it soon.</p>
+          <p class="case__note">The client is confidential, so their brand and product screens are not shown. The images come from the system’s own documentation.</p>
+        </div>
+        <dl class="case__meta">
+          <div><dt>Context</dt><dd>Softtek, for an enterprise client</dd></div>
+          <div><dt>Role</dt><dd>Design System designer, defining and evolving the system</dd></div>
+          <div><dt>Scope</dt><dd>Token architecture, foundations, 60 components, documentation and handoff</dd></div>
+        </dl>
+      </div>
+
+      <h2 class="case__h2">The challenge</h2>
+      <p class="case__p">The product needed a single source of truth that design and development could share. It had to support light and dark mode, adapt to desktop, tablet and mobile, and be ready for a second product without rebuilding everything. That meant thinking about structure first and visuals second.</p>
+
+      <h2 class="case__h2">Token architecture</h2>
+      <p class="case__p">Colour works in three layers. Primitives hold the raw values, brand tokens give them a role inside the palette, and semantic tokens say what they are for. Components only use semantic tokens, so changing a theme or adding a second product means remapping one layer instead of touching every component.</p>
+      <ol class="token-chain" aria-label="Example of how a colour token is resolved">
+        <li class="token-chain__step"><span class="token-chain__layer">Primitive</span><code>colors-primitive-water-600</code><span class="token-chain__value"><span class="swatch" style="--swatch:#0068BB" aria-hidden="true"></span>#0068BB</span></li>
+        <li class="token-chain__step"><span class="token-chain__layer">Brand</span><code>colors-brand-colors-primary-600</code><span class="token-chain__value">Primary palette</span></li>
+        <li class="token-chain__step"><span class="token-chain__layer">Semantic</span><code>text-brand-default</code><span class="token-chain__value">Light: primary-600 · Dark: primary-400</span></li>
+        <li class="token-chain__step"><span class="token-chain__layer">Component</span><code>Button</code><span class="token-chain__value">Secondary and tertiary labels</span></li>
+      </ol>
+      <p class="case__p">Every token has a code syntax (for example <code>--text-brand-default</code>), so the name in the design file is the same name developers use.</p>
+
+      <h2 class="case__h2">Foundations</h2>
+      <h3 class="case__h3">Colour</h3>
+      <p class="case__p">Each palette is a ramp from 25 to 950. This is the primary one, built on the <code>water</code> primitive.</p>
+      <ol class="ramp" aria-label="Primary colour ramp, from 25 to 950">
+          <li class="ramp__step" style="--swatch:#F0F8FF"><span class="ramp__name">25</span><span class="ramp__hex">#F0F8FF</span></li>
+          <li class="ramp__step" style="--swatch:#E6F1FA"><span class="ramp__name">50</span><span class="ramp__hex">#E6F1FA</span></li>
+          <li class="ramp__step" style="--swatch:#B0D3F0"><span class="ramp__name">100</span><span class="ramp__hex">#B0D3F0</span></li>
+          <li class="ramp__step" style="--swatch:#8ABEE8"><span class="ramp__name">200</span><span class="ramp__hex">#8ABEE8</span></li>
+          <li class="ramp__step" style="--swatch:#54A1DE"><span class="ramp__name">300</span><span class="ramp__hex">#54A1DE</span></li>
+          <li class="ramp__step" style="--swatch:#338ED8"><span class="ramp__name">400</span><span class="ramp__hex">#338ED8</span></li>
+          <li class="ramp__step" style="--swatch:#0072CE"><span class="ramp__name">500</span><span class="ramp__hex">#0072CE</span></li>
+          <li class="ramp__step" style="--swatch:#0068BB"><span class="ramp__name">600</span><span class="ramp__hex">#0068BB</span></li>
+          <li class="ramp__step" style="--swatch:#005192"><span class="ramp__name">700</span><span class="ramp__hex">#005192</span></li>
+          <li class="ramp__step" style="--swatch:#003F71"><span class="ramp__name">800</span><span class="ramp__hex">#003F71</span></li>
+          <li class="ramp__step" style="--swatch:#003057"><span class="ramp__name">900</span><span class="ramp__hex">#003057</span></li>
+          <li class="ramp__step" style="--swatch:#012039"><span class="ramp__name">950</span><span class="ramp__hex">#012039</span></li>
+      </ol>
+      <p class="case__p">Semantic tokens map those values to each mode. A few examples:</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-labelledby="sem-caption">
+        <table class="token-table">
+          <caption id="sem-caption">Semantic text tokens in light and dark mode</caption>
+          <thead><tr><th scope="col">Token</th><th scope="col">Light</th><th scope="col">Dark</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><code>text-brand-default</code></th><td><span class="swatch" style="--swatch:#0068BB" aria-hidden="true"></span><code>primary-600</code></td><td><span class="swatch" style="--swatch:#338ED8" aria-hidden="true"></span><code>primary-400</code></td></tr>
+            <tr><th scope="row"><code>text-brand-hover</code></th><td><span class="swatch" style="--swatch:#0068BB" aria-hidden="true"></span><code>primary-600</code></td><td><span class="swatch" style="--swatch:#B0D3F0" aria-hidden="true"></span><code>primary-100</code></td></tr>
+            <tr><th scope="row"><code>text-brand-focus</code></th><td><span class="swatch" style="--swatch:#005192" aria-hidden="true"></span><code>primary-700</code></td><td><span class="swatch" style="--swatch:#338ED8" aria-hidden="true"></span><code>primary-400</code></td></tr>
+            <tr><th scope="row"><code>text-neutral-default</code></th><td><span class="swatch" style="--swatch:#2E2E2E" aria-hidden="true"></span><code>grey-light-700</code></td><td><span class="swatch" style="--swatch:#ECECEC" aria-hidden="true"></span><code>grey-dark-50</code></td></tr>
+            <tr><th scope="row"><code>text-neutral-subtle</code></th><td><span class="swatch" style="--swatch:#767676" aria-hidden="true"></span><code>grey-light-400</code></td><td><span class="swatch" style="--swatch:#A8A8A8" aria-hidden="true"></span><code>grey-dark-200</code></td></tr>
+            <tr><th scope="row"><code>text-error-default</code></th><td><span class="swatch" style="--swatch:#9F2323" aria-hidden="true"></span><code>red-700</code></td><td><span class="swatch" style="--swatch:#E65A5A" aria-hidden="true"></span><code>red-400</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="case__h3">Typography</h3>
+      <p class="case__p">Two families, Inter for the interface and Martian Mono for code and data, organised in display, heading, body and label roles. Sizes and line heights are tokens that change per breakpoint, so a single text style works on every screen.</p>
+      <figure class="case__fig">
+        <img src="../assets/img/cases/design-system-typography.webp" alt="Typography documentation page: the four display sizes, lg, md, sm and xs, in Inter Bold with their size, line height and letter spacing." width="1600" height="1126" loading="lazy">
+      </figure>
+      <div class="table-scroll" tabindex="0" role="region" aria-labelledby="typo-caption">
+        <table class="token-table">
+          <caption id="typo-caption">Display tokens per breakpoint (size / line height, in px)</caption>
+          <thead><tr><th scope="col">Token</th><th scope="col">Desktop</th><th scope="col">Tablet</th><th scope="col">Mobile</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><code>display-lg</code></th><td>96 / 106</td><td>72 / 84</td><td>72 / 84</td></tr>
+            <tr><th scope="row"><code>display-md</code></th><td>76 / 84</td><td>60 / 72</td><td>60 / 72</td></tr>
+            <tr><th scope="row"><code>display-sm</code></th><td>60 / 66</td><td>48 / 56</td><td>48 / 56</td></tr>
+            <tr><th scope="row"><code>display-xs</code></th><td>48 / 54</td><td>40 / 48</td><td>40 / 48</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="case__h3">Effects and iconography</h3>
+      <p class="case__p">Shadows and background blurs are tokens too, each with its scale and its code name. Icons come from Material Symbols Rounded inside an icon container with four sizes, and the documentation sets the rules for naming, constraints and colour so new icons stay consistent.</p>
+      <figure class="case__fig">
+        <a href="../assets/img/cases/design-system-effects-icons.webp"><img src="../assets/img/cases/design-system-effects-icons.webp" alt="Three documentation pages side by side: shadow tokens from xs to xxxl, background blur tokens from s to xl, and the iconography page with the icon container sizes and the icon library." width="2363" height="1200" loading="lazy"></a>
+        <figcaption class="case__note">Open the image to see it at full size.</figcaption>
+      </figure>
+
+      <h2 class="case__h2">Components</h2>
+      <p class="case__p">The library has 60 components. Each one is built with component properties instead of endless variants. The button is a good example: five properties cover every case without multiplying variants.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-labelledby="btn-caption">
+        <table class="token-table token-table--wrap">
+          <caption id="btn-caption">Button properties</caption>
+          <thead><tr><th scope="col">Property</th><th scope="col">Values</th><th scope="col">When to use it</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Type</th><td>Primary · Secondary · Tertiary</td><td>Primary for the main action of a screen or modal; secondary and tertiary for complementary or lower-priority actions</td></tr>
+            <tr><th scope="row">Size</th><td>S · M</td><td>Matches the density of the context</td></tr>
+            <tr><th scope="row">State</th><td>Default · Hover · Focus · Active · Disabled · Loading</td><td>Interaction feedback, always the same across types</td></tr>
+            <tr><th scope="row">Icons</th><td>Optional, before and after the label</td><td>Reinforce the action, never replace the label</td></tr>
+            <tr><th scope="row">Badge</th><td>Optional</td><td>Shows a count or a pending item linked to the action</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="case__p">Every state is designed and documented in both modes: default, hover, focus, active, disabled and loading, in sizes S and M. Focus uses a visible ring with its own token, so keyboard users always know where they are.</p>
+      <figure class="case__fig">
+        <img src="../assets/img/cases/design-system-button-states.webp" alt="Primary button state matrix in light and dark mode: default, hover, focus, active, disabled and loading, in sizes S and M." width="1960" height="970" loading="lazy">
+      </figure>
+
+      <h2 class="case__h2">Documentation and handoff</h2>
+      <p class="case__p">Each foundation and component has its own page with a status badge, a description, recommended uses and the full set of variants, written for designers and developers alike. Handoff is a token package delivered to development, plus an ongoing conversation with the team to improve components and solve questions as they come up.</p>
+
+      <h2 class="case__h2">Results</h2>
+      <ul class="case__list">
+        <li>60 documented components, with light and dark mode and responsive typography.</li>
+        <li>One product already built on the system, and a second one coming soon.</li>
+        <li>A shared language between design and development: the same token names in Figma and in code.</li>
+      </ul>
+
+      <h2 class="case__h2">What’s next: AI-ready</h2>
+      <p class="case__p">I completed the Design System Specialist course at Figma.Camp, and now I’m researching how to make systems like this one AI-ready. A clear token architecture, semantic naming and well-defined component properties are exactly what an AI tool needs to understand when, how and why to use each piece.</p>
+
+      <nav class="case__nav" aria-label="More projects">
+        <a class="btn btn--secondary btn--m" href="../projects.html">More projects</a>
+        <a class="btn btn--primary btn--m" href="petup.html">Next: petUp</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <p>© 2027 | María Prieto-Puga García</p>
+  </footer>
+</body>
+</html>

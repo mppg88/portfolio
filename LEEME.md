@@ -59,3 +59,4 @@ Abrir `index.html` en el navegador, o `python3 -m http.server` dentro de la carp
 - Categoría = la misma que en la card ("Disciplina · Matiz").
 - H2/H3 en mayúscula inicial. Textos alt descriptivos (qué se ve, no el nombre del proyecto).
 - Galerías con pie de foto: componente `.case__gallery` / `.case__gallery-item`.
+- Iconos de la web (generados desde assets/img/avatar.svg): favicon.ico (16/32/48), assets/img/icon-192.png y apple-touch-icon.png (180, fondo completo light-purple porque iOS rellena las transparencias). Si cambia el avatar, hay que regenerarlos.

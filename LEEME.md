@@ -3,7 +3,7 @@
 Web en HTML + CSS + un poco de JS, sin dependencias ni build. Se sube tal cual a cualquier hosting.
 
 ## Estructura
-- `index.html` Home (con splash de logo la primera vez por sesión y al pulsar el logo)
+- `index.html` Home (con splash de logo la primera vez por sesión)
 - `projects.html`, `about.html`, `contact.html`
 - `projects/*.html` Casos de cada proyecto
 - `assets/css/styles.css` Tokens + estilos (fuente de verdad): primitivos (`--purple`, `--fluor`…) → semánticos (`--color-*`, `--type-*`) → componentes.
@@ -48,7 +48,7 @@ Abrir `index.html` en el navegador, o `python3 -m http.server` dentro de la carp
 - 22/12/2026 · Footer en iPhone: el fondo de `html` pasa a `--color-accent` al llegar al final de la página, para que no asome una franja blanca bajo el footer. `body` va sin fondo a propósito; el blanco lo ponen `.site-header` y `main`.
 
 - 22/12/2026 · About: textos nuevos a partir del LinkedIn de María. Orden: How I think (ancho completo, `.about__block--wide`, tamaño lead) y rejilla 2×2 con Now / Exploring / Before / Beyond the screen. Sustituye a la composición en 3 bloques.
-- 22/12/2026 · Logo: en todas las páginas enlaza a la home con `?intro`, que lanza siempre la animación (`assets/js/splash.js`) y después limpia la URL. En páginas nuevas, usar el mismo enlace en `.logo`.
+- 22/12/2026 · Logo: lleva directo a la home. La animación solo sale al entrar en la web (una vez por sesión); se probó lanzarla también desde el logo y se descartó.
 
 ## Guía de contenido de los casos
 - Ficha (`.case__meta`), siempre los mismos 3 campos y en este orden:

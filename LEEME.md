@@ -45,6 +45,7 @@ Abrir `index.html` en el navegador, o `python3 -m http.server` dentro de la carp
 - OITO: título OITO, ficha (freelance), secciones Social media / Video, textos y alts. Pendiente sección Identity (logo, paleta, tipografía).
 - Fina Mantiñán: ficha, Kiosco Alfonso, secciones Catalogue / Exterior banner, alts. Revolta Swing se sustituirá por otro proyecto (no tocado).
 - Fina: Fiera Gráfica (Trama), 2019. María Antonieta: ficha, Concept & moodboard / Final cover, alts.
+- 22/12/2026 · Footer en iPhone: el fondo de `html` pasa a `--color-accent` al llegar al final de la página, para que no asome una franja blanca bajo el footer. `body` va sin fondo a propósito; el blanco lo ponen `.site-header` y `main`.
 
 ## Guía de contenido de los casos
 - Ficha (`.case__meta`), siempre los mismos 3 campos y en este orden:

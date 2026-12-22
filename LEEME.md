@@ -47,6 +47,8 @@ Abrir `index.html` en el navegador, o `python3 -m http.server` dentro de la carp
 - Fina: Fiera Gráfica (Trama), 2019. María Antonieta: ficha, Concept & moodboard / Final cover, alts.
 - 22/12/2026 · Footer en iPhone: el fondo de `html` pasa a `--color-accent` al llegar al final de la página, para que no asome una franja blanca bajo el footer. `body` va sin fondo a propósito; el blanco lo ponen `.site-header` y `main`.
 
+- 22/12/2026 · About: textos nuevos a partir del LinkedIn de María. Orden: How I think (ancho completo, `.about__block--wide`, tamaño lead) y rejilla 2×2 con Now / Exploring / Before / Beyond the screen. Sustituye a la composición en 3 bloques.
+
 ## Guía de contenido de los casos
 - Ficha (`.case__meta`), siempre los mismos 3 campos y en este orden:
   - **Context**: dónde o para quién (curso, freelance + cliente, empresa + cliente, reto).

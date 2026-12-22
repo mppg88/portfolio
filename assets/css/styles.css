@@ -360,10 +360,11 @@ a { color: inherit; }
 .about__title { font-size: var(--type-display); font-weight: var(--font-bold); color: var(--color-heading); line-height: var(--leading-display); }
 .about__lead { font-size: var(--type-lead); font-style: italic; font-weight: var(--font-light); line-height: var(--leading-lead); }
 .about__photo { width: 100%; max-height: 520px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius-l); }
-.about__blocks { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); padding-top: var(--space-6); border-top: var(--border-s) solid var(--color-divider); }
+.about__blocks { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-6) var(--space-8); padding-top: var(--space-6); border-top: var(--border-s) solid var(--color-divider); }
 .about__block { display: flex; flex-direction: column; gap: var(--space-3); }
 .about__block-title { font-size: var(--type-heading-s); line-height: var(--leading-heading); font-weight: var(--font-bold); color: var(--color-heading); }
-.about__block p + .about__block-title { margin-top: var(--space-3); }
+.about__block--wide { grid-column: 1 / -1; }
+.about__block--wide p { max-width: 70ch; font-size: var(--type-lead); line-height: var(--leading-lead); text-wrap: pretty; }
 .btn-group { display: flex; flex-wrap: wrap; gap: var(--space-3); }
 
 /* ---------- Contact ---------- */

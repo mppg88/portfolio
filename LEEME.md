@@ -11,7 +11,7 @@ Web en HTML + CSS + un poco de JS, sin dependencias ni build. Se sube tal cual a
 - `assets/img/` Imágenes optimizadas en WebP
 
 ## Ver en local
-Abrir `index.html` en el navegador, o `python3 -m http.server` dentro de la carpeta.
+Usar `python3 -m http.server` dentro de la carpeta. Si se abre `index.html` directamente como archivo, el logo no lleva a la home, porque enlaza a la raíz del sitio.
 
 ## Subir a Hostalia (cuando tengas hosting)
 1. Contratar un plan de hosting (vale el más básico, es una web estática).
